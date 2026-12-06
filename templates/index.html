@@ -1,9 +1,12 @@
 
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="utf-8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="theme-color" content="#151515">
 
     <title>Kanav Fast Food</title>
 
@@ -21,14 +24,27 @@
 
     <!-- NAVBAR -->
     <nav class="navbar">
-        <h2>KANAV FAST FOOD</h2>
+
+        <div class="brand-content">
+
+            <h2>KANAV FAST FOOD</h2>
+
+            <p class="tagline">
+                FRESH • TASTY • DELICIOUS
+            </p>
+
+        </div>
+
     </nav>
 
     <!-- MENU -->
     <main class="menu">
+
         <img
             src="{{ url_for('static', filename='menu.jpg') }}"
-            alt="Kanav Fast Food Menu">
+            alt="Kanav Fast Food Menu"
+        >
+
     </main>
 
 </body>
