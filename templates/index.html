@@ -1,18 +1,35 @@
+
 <!doctype html>
 <html lang="en">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Kanav Food Point Menu</title>
+
+    <title>Kanav Fast Food</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
 </head>
+
 <body>
-    <main class="menu">
-        <img src="{{ url_for('static', filename='menu.jpg') }}"
-         alt="Kanav Food Point Menu">
-    </main>
+
+    <!-- WELCOME ANIMATION -->
     <div class="welcome" aria-hidden="true">
         <span class="welcome-half welcome-left">WELCOME</span>
         <span class="welcome-half welcome-right">WELCOME</span>
     </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <h2>KANAV FAST FOOD</h2>
+    </nav>
+
+    <!-- MENU -->
+    <main class="menu">
+        <img
+            src="{{ url_for('static', filename='menu.jpg') }}"
+            alt="Kanav Fast Food Menu">
+    </main>
+
 </body>
 </html>
